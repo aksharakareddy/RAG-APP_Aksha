@@ -1,0 +1,14 @@
+# Files
+db/data/*
+embedder/data/*
+
+# Folders
+.claude/worktrees/*
+
+# UI
+ui/.metadata
+.env/*
+.env
+
+# The Git Keep Trick
+!.gitkeep
